@@ -1,0 +1,26 @@
+.question-container {
+  background-color: #ffffff;
+  min-height: 100%;
+  padding: 52px 48px;
+  box-sizing: border-box;
+  border-radius: 4px;
+}
+
+.question-text {
+  color: #174a8b;
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  line-height: 1.45;
+  font-weight: 700;
+  margin: 0;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.options-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 48px;
+  row-gap: 32px;
+  margin-top: 24px;
+}

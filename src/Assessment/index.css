@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+}
+
+.assessment-page {
+  min-height: 100vh;
+  background-color: #f5f7fb;
+}
+
+/* Loading */
+
+.loader-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main layout */
+
+.assessment-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+  padding: 32px;
+}
+
+/* Left question area */
+
+.question-section {
+  background-color: #ffffff;
+  min-height: 800px;
+  padding: 48px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Next button */
+
+.next-button-container {
+  margin-top: auto;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.next-button-container button {
+  background-color: #1f4f8f;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.next-button-container button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Right side */
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Timer */
+
+.timer-box {
+  background-color: #50679b;
+  color: #ffffff;
+  height: 55px;
+  padding: 0 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.timer-box p {
+  margin: 0;
+  font-size: 20px;
+}
+
+/* Question palette */
+
+.palette-box {
+  background-color: #ffffff;
+  min-height: 650px;
+}

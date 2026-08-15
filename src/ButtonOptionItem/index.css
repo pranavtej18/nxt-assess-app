@@ -1,0 +1,15 @@
+.option-button {
+  width: 170px;
+  height: 82px;
+  background-color: #e8f1fb;
+  border: none;
+  border-radius: 8px;
+  color: #34445a;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.option-button.selected {
+  background-color: #5c7099 !important;
+  color: #ffffff !important;
+}
